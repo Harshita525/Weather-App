@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.card {
+  width: 500px;
+  height: 600px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%);
+  box-shadow: gray;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+h3 {
+  font-size: 34px;
+  padding: 10px;
+}
+
+.city {
+  font-size: 28px;
+  padding: 10px;
+}
+
+h4 {
+  font-size: 28px;
+  padding: 10px;
+}
+
+h5 {
+  font-size: 26px;
+  padding: 10px;
+}
+
+.input-box {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.btn-container {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  width: 140px;
+  background-color: #2C7F9A;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+}
+
+span {
+  font-size: 16px;
+  color: #E5E7EB;
+}
+
+p {
+  font-size: 16px;
+  color: #fff;
+}
